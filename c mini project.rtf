@@ -1,0 +1,269 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Courier New;}{\f1\fnil Courier New;}{\f2\fnil\fcharset1 Segoe UI Symbol;}{\f3\fnil\fcharset1 Segoe UI Symbol;}}
+{\*\generator Riched20 10.0.22621}\viewkind4\uc1 
+\pard\b\f0\fs32\lang16393 C PROGRAMMING MINI PROJECT DOCUMENTATION \par
+\par
+             REPORT\par
+\par
+\par
+\b0\fs28 PROJECT TITLE :ROCK-PAPER-SCISSOR\par
+\par
+STUDENT NAME:VIONOTHINI.K\par
+\par
+REGISTER NUMBER:921724115050\par
+\par
+DEPARTMENT :COMPUTER SCIENCE AND DESIGN\par
+\par
+COLLEGE NAME:SETHU INSTITUTE OF TECHNOLOGY\par
+\par
+COURSE:PROGRAMMING IN C\par
+\par
+TRAINER NAME:BALAJI\par
+\par
+SUBMISSION DATE:26/02/2026\par
+\par
+\par
+\par
+\par
+\par
+\par
+\b ABSTRACT:\par
+      \b0 The Rock Paper Scissors game is a simple console-based program developed using the C programming language. In this game, the user plays against the computer by choosing Rock, Paper, or Scissors. The computer generates its choice randomly using the rand() function. The program compares the choices of the user and the computer to determine the winner based on predefined rules. If both choices are the same, the game results in a draw. This project demonstrates basic programming concepts such as loops, conditional statements, and random number generation. It helps beginners understand simple game logic and user interaction in C programming.\par
+\par
+\par
+\b INTRODUCTION:\par
+\b0       Rock Paper Scissors is a popular hand game usually played between two players. In this project, the game is implemented using the C programming language where a user plays against the computer. The user selects one of the three options: Rock, Paper, or Scissors, and the computer generates its choice randomly. The program then compares both choices and determines the winner based on predefined rules. This project helps to understand basic programming concepts such as loops, conditional statements, and random number generation. It also demonstrates how simple game logic can be implemented in a console-based application using C.\par
+\par
+\par
+\b OBJECTIVES:\par
+\b0     * To develop a simple console-based game using the C programming language.\par
+\par
+    * To allow the user to play Rock Paper Scissors against the computer.\par
+\par
+     * To implement random number generation for the computer\rquote s choice.\par
+\par
+     * To apply basic programming concepts such as loops, conditional statements, and user input.\par
+\par
+     * To understand the logic of decision-making in programming.\par
+\par
+     * To create an interactive and beginner-friendly mini project in C.\par
+\par
+\b\par
+TOOLS AND TECHNOLOGIES:\f1\par
+\b0\par
+\f0     \f1 Programming Language: C\par
+\par
+\f0     \f1 Compiler: GCC or Turbo C\par
+\par
+\f0     \f1 Development Environment / IDE: Code::Blocks or \f0        \f1 Dev-C++\par
+\par
+\f0     \f1 Operating System: Microsoft Windows / Linux\par
+\par
+\f0     \f1 Libraries Used: stdio.h, stdlib.h, time.h\par
+\par
+\f0     \f1 Platform: Console / Command Line Interface (CLI)\par
+\par
+\f0\par
+\par
+\b SYSTEM REQUIREMENTS :\par
+    \par
+    Hardware Requirements :\par
+ \b0\par
+        Processor: Minimum Intel Pentium or above\par
+\par
+        RAM: 2 GB or higher\par
+\par
+        Hard Disk: 50 MB free space\par
+\par
+        Keyboard and Monitor\par
+\par
+        Basic Computer System\par
+\par
+    \b Software Requirements:\par
+\b0\par
+        Programming Language: C\par
+\par
+        Compiler: GCC or Turbo C\par
+\par
+        IDE / Editor: Code::Blocks or Dev-C++\par
+\par
+        Operating System: Microsoft Windows / Linux\par
+\par
+\b METHODOLOGY:\par
+\b0       \f1\par
+\b\f0 1.\f1 Start the Program\par
+\b0 The program begins by displaying the game menu with three options: Rock, Paper, and Scissors.\par
+\par
+\b\f0 2.\f1 User Input\par
+\b0 The user selects one option by entering a number corresponding to Rock, Paper, or Scissors.\par
+\par
+\b\f0 3.\f1 Computer Choice Generation\b0\par
+The computer randomly selects one option using the rand() function.\par
+\par
+\b\f0 4.\f1 Comparison of Choices\par
+\b0 The program compares the user\rquote s choice with the computer\rquote s choice using conditional statements.\par
+\b\par
+\f0 5.\f1 Result Display\par
+\b0 Based on the comparison, the program displays whether the user wins, the computer wins, or the game ends in a draw.\par
+\par
+\b\f0 6.\f1 Repeat the Game\par
+\b0 The program asks the user if they want to play again and repeats the process if the user chooses to continue.\par
+\par
+\b\f0 7.\f1 End the Program\par
+\b0 The program terminates when the user chooses not to continue the game.\par
+\par
+\par
+\b\f0 FLOW CHART:\b0\par
+          \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+          \f2\u9474?\f0      Start     \f2\u9474?\f0\par
+          \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                  \f2\u9474?\f0\par
+                  \f2\u9660?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9474?\f0  Display Game Menu \f2\u9474?\f0\par
+        \f2\u9474?\f0  Rock/Paper/Scissor\f2\u9474?\f0\par
+        \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                  \f2\u9474?\f0\par
+                  \f2\u9660?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9474?\f0   Get User Choice  \f2\u9474?\f0\par
+        \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                  \f2\u9474?\f0\par
+                  \f2\u9660?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9474?\f0  Generate Computer \f2\u9474?\f0\par
+        \f2\u9474?\f0  Random Choice     \f2\u9474?\f0\par
+        \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                  \f2\u9474?\f0\par
+                  \f2\u9660?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9474?\f0  Compare Choices   \f2\u9474?\f0\par
+        \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                  \f2\u9474?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9532?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9660?\f0          \f2\u9660?\f0          \f2\u9660?\f0\par
+   User Wins   Computer Wins   Draw\par
+        \f2\u9474?\f0          \f2\u9474?\f0          \f2\u9474?\f0\par
+        \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9524?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                \f2\u9474?\f0    \f2\u9474?\f0\par
+                \f2\u9660?\f0    \f2\u9660?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9474?\f0  Play Again? (Y/N) \f2\u9474?\f0\par
+        \f2\u9492?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9516?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9496?\f0\par
+                \f2\u9474?\f0\par
+        \f2\u9484?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9524?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\u9488?\f0\par
+        \f2\u9474?\f0                \f2\u9474?\f0\par
+       Yes             No\par
+        \f2\u9474?\f0                \f2\u9474?\f0\par
+        \f2\u9660?\f0                \f2\u9660?\f0\par
+   Repeat Game        End\par
+\b\par
+\par
+PROGRAM CODE:\par
+     \par
+ \b0 #include <stdio.h>\par
+ #include <stdlib.h>\par
+ #include <time.h>\par
+\par
+int main() \{\par
+    int userChoice, computerChoice;\par
+    char playAgain;\par
+\par
+    srand(time(0));  // Seed for random number\par
+\par
+    do \{\par
+        printf("\\n===== ROCK PAPER SCISSORS =====\\n");\par
+        printf("1. Rock\\n2. Paper\\n3. Scissors\\n");\par
+        printf("Enter your choice (1-3): ");\par
+        scanf("%d", &userChoice);\par
+\par
+        computerChoice = rand() % 3 + 1;\par
+\par
+        printf("Computer chose: ");\par
+        switch(computerChoice) \{\par
+            case 1: printf("Rock\\n"); break;\par
+            case 2: printf("Paper\\n"); break;\par
+            case 3: printf("Scissors\\n"); break;\par
+        \}\par
+\par
+        if(userChoice == computerChoice)\par
+            printf("It's a Draw!\\n");\par
+        else if((userChoice == 1 && computerChoice == 3) ||\par
+                (userChoice == 2 && computerChoice == 1) ||\par
+                (userChoice == 3 && computerChoice == 2))\par
+            printf("\f3\u-10180?\u-8311?\f0  You Win!\\n");\par
+        else if(userChoice >=1 && userChoice <=3)\par
+            printf("\f3\u-10179?\u-9029?\f0  Computer Wins!\\n");\par
+        else\par
+            printf("Invalid choice!\\n");\par
+\par
+        printf("Play again? (y/n): ");\par
+        scanf(" %c", &playAgain);\par
+\par
+    \} while(playAgain == 'y' || playAgain == 'Y');\par
+\par
+    printf("Thanks for playing!\\n");\par
+    return 0;\par
+\}\par
+\par
+\par
+\b SAMPLE OUTPUT:\b0\par
+     ===== ROCK PAPER SCISSORS =====\par
+     1. Rock \par
+     2. Paper\par
+     3. Scissors\par
+     Enter your choice (1-3): 1\par
+     Computer chose: Paper\par
+     \f3\u-10179?\u-9029?\f0  Computer Wins!\par
+     Play again? (y/n): y\par
+\par
+\par
+\b RESULT:\b0  \par
+\b    \b0 The Rock Paper Scissors game was successfully developed using the C programming language. The program allows the user to play the game against the computer through a console interface. The computer generates its choice randomly, and the program compares both choices to determine the winner. The game correctly displays whether the user wins, the computer wins, or if the result is a draw. The program runs successfully and demonstrates the use of basic C programming concepts such as loops, conditional statements, and random number generation.\par
+\par
+\par
+\b Applications:\par
+     Learning Tool\b0 : Helps beginners understand basic concepts of C programming such as loops, conditions, and random numbers.\par
+\par
+\b Game Development Basics: \b0 Introduces simple game logic and program structure for beginners.\par
+\par
+\b Programming Practice\b0 : Useful for students to practice problem-solving and coding skills.\par
+\par
+\b Educational Demonstration: \b0 Can be used in classrooms or labs to demonstrate basic programming concepts.\par
+\par
+\b Mini Project for Students: \b0 Suitable for academic mini projects in computer science or engineering courses.\par
+\par
+\b Foundation for Advanced Games\b0 : Can be extended to create more advanced games with graphics and additional features.\par
+\par
+\par
+\b Conclusion:\par
+    \b0 The Rock Paper Scissors game was successfully implemented using the C programming language. This project demonstrates basic programming concepts such as conditional statements, loops, and random number generation. The program allows the user to play against the computer and displays the result based on the game rules. It helps beginners understand simple game logic and user interaction in console-based applications. Overall, this project improves programming skills and provides a foundation for developing more advanced games in the future.\par
+\par
+\par
+\b Future Enhancement\b0 :\par
+     \b Scoreboard System\b0 : Add a feature to store and display the player\rquote s score after multiple rounds.\par
+\par
+\b Multiplayer Mode: \b0 Allow two users to play against each other instead of playing only with the computer.\par
+\par
+\b Graphical Interface\b0 : Develop a graphical version of the game instead of a console-based interface.\par
+\par
+\b Difficulty Levels\b0 : Introduce different difficulty levels where the computer can make smarter choices.\par
+\par
+\b Sound Effects\b0 : Add sound effects to make the game more interactive and engaging.\par
+\par
+\b Game Statistics: \b0 Display game statistics such as total wins, losses, and draws.\par
+\par
+\par
+\b References:\par
+     The C Programming Language\b0  \f1\endash  Brian W. Kernighan and Dennis Ritchie.\par
+\par
+\b Programming in ANSI C \b0\endash  E. Balagurusamy.\par
+\par
+GCC Documentation.\par
+\par
+\b W3Schools\b0  \endash  C Programming Tutorials.\par
+\par
+\b GeeksforGeeks\b0  \endash  C Programming Examples and Concepts.\f0\par
+     \par
+  \par
+}
+ 
